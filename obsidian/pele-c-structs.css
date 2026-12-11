@@ -1,0 +1,39 @@
+/*
+ * Obsidian CSS Snippet for cstruct2pele (`--diagram er`)
+ *
+ * Install:
+ *   1. Copy this file to <your-vault>/.obsidian/snippets/pele-c-structs.css
+ *   2. Enable it under Settings -> Appearance -> CSS snippets
+ *
+ * Works natively with Pele-rendered `erDiagram` blocks pasted from:
+ *   cstruct2pele header.h --diagram er --copy --no-color-by-kind
+ */
+
+.theme-light .pele-er {
+  --c2p-er-type: #24837b;
+  --c2p-er-name: #100f0f;
+  --c2p-er-comment: #bc5215;
+}
+
+.theme-dark .pele-er {
+  --c2p-er-type: #3aa99f;
+  --c2p-er-name: #e6e4d9;
+  --c2p-er-comment: #da702c;
+}
+
+.pele-er .pele-er-type {
+  fill: var(--c2p-er-type, var(--text-accent));
+  font-family: var(--font-monospace);
+}
+
+.pele-er .pele-er-name {
+  fill: var(--c2p-er-name, var(--text-normal));
+  font-family: var(--font-monospace);
+  font-weight: 600;
+}
+
+.pele-er .pele-er-comment {
+  fill: var(--c2p-er-comment, var(--text-muted));
+  font-family: var(--font-monospace);
+  font-style: italic;
+}

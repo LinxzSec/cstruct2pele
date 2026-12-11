@@ -1,0 +1,34 @@
+{
+  "name": "cstruct2pele",
+  "version": "0.2.1",
+  "description": "CLI tool that turns C structure definitions into beautiful Mermaid class diagrams and Pele-rendered SVGs",
+  "type": "module",
+  "bin": {
+    "cstruct2pele": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc && node -e \"import('node:fs').then(fs => fs.chmodSync('dist/cli.js', 0o755))\"",
+    "prepare": "npm run build",
+    "dev": "node --experimental-strip-types src/cli.ts",
+    "test": "npm run build && node --test dist/test/*.test.js"
+  },
+  "keywords": [
+    "c",
+    "struct",
+    "mermaid",
+    "pele",
+    "diagram",
+    "svg",
+    "cli"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "pele": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0"
+  }
+}
