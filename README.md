@@ -14,6 +14,12 @@ A fast, zero-DOM CLI tool that turns pure C structure definitions (`struct`, `un
 
 ---
 
+## Example diagram
+
+[![Kernel filesystem diagram showing relationships between C structs, unions, and enums](examples/kernel_fs.svg)](examples/kernel_fs.svg)
+
+The diagram comes from [`examples/kernel_fs.h`](examples/kernel_fs.h) and shows 25 types and 50 relationships. Select the image to open the full-size SVG.
+
 ## Setup on a New Machine
 
 ### Prerequisites
